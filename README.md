@@ -1,72 +1,46 @@
-# 👋 Hi, I'm Ahmed Ihab Zaky
+# Ahmed Ihab Zaky — .NET Backend Developer
 
-I'm a passionate *Back-End Developer* specialized in *.NET technologies*, with a strong interest in building real-world, scalable web applications and APIs.
+Computer Science graduate from Menoufia University (July 2025),
+focused on building secure, well-structured REST APIs with ASP.NET Core.
 
----
-
-## 🚀 About Me
-
-- 🎓 Computer Science student at Faculty of Science, Menoufia University (Graduating July 2025)  
-- 💻 Focused on *Back-End Development* using ASP.NET Core Web API  
-- 🧰 Experienced with *Entity Framework, **SQL Server, and **LINQ*  
-- 🛠 Applying Clean Architecture and Repository Pattern in real projects  
-- 🌐 Familiar with *Frontend basics*: HTML, CSS, JavaScript  
-- 📧 Implemented secure authentication, password reset with MailKit  
-- 🧠 Self-taught through *YouTube*, programming books, Coach Academy & Digital Egypt Initiative  
-- 🛒 Currently working on an *eCommerce web app* to publish on GitHub  
-- 🧠 Always learning and improving through hands-on coding and problem-solving
+I care about writing clean, maintainable code and understanding the
+"why" behind every pattern I use — not just making things work.
 
 ---
 
-## 🛠 Tech Stack
+## About Me
 
-*Languages:*  
-- C#  
-- JavaScript  
-- HTML5 & CSS3
-
-*Backend:*  
-- ASP.NET Core Web API  
-- Entity Framework Core  
-- LINQ
-
-*Database:*  
-- SQL Server  
-- (Basic) MySQL
-
-*Frontend (Familiar):*  
-- HTML, CSS, JavaScript  
-- Bootstrap
-
-*Tools & Platforms:*  
-- Visual Studio  
-- Git & GitHub  
-- Postman  
-- Swagger  
+- 🎓 B.Sc. Computer Science — Faculty of Science, Menoufia University (2025)
+- 💻 Specializing in backend development with ASP.NET Core Web API
+- 🔐 Experienced with JWT authentication, password hashing, and secure API design
+- 🏗️ Applying layered architecture and clean code principles in every project
+- 📧 Implemented email features including password reset flows using MailKit
+- 🛒 Currently building a full eCommerce API — coming to GitHub soon
 
 ---
 
-## 📫 How to Reach Me
+## Tech Stack
 
-- 📧 *Email:* ahmeddehab454@gmail.com  
-- 💼 *LinkedIn:* [Ahmed Ihab](https://www.linkedin.com/in/ahmed-ihab-b618ba265)  
-- 💻 *GitHub:* [AhmedIhab454](https://github.com/AhmedIhab454)
+**Backend**
+- C# / ASP.NET Core Web API
+- Entity Framework Core / LINQ
+- JWT Bearer Authentication
+- MailKit
+
+**Database**
+- SQL Server
+- MySQL (familiar)
+
+**Tools**
+- Visual Studio / Git / GitHub
+- Swagger / Postman
 
 ---
 
-⭐ Feel free to check out my projects and follow me for updates!
+## Projects
 
-<!--
-**AhmedIhab454/AhmedIhab454** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Description | Stack |
+|---------|-------------|-------|
+| [Task Manager API v2](your-repo-link) | Secure REST API with JWT auth, user-scoped tasks, full CRUD, and global error handling | ASP.NET Core, EF Core, SQL Server |
+| [Expense Tracker API](your-repo-link) | REST API for tracking personal expenses | ASP.NET Core, EF Core |
+| [Task Manager API v1](your-repo-link) | Basic CRUD API — th
