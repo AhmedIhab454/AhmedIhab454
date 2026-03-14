@@ -39,8 +39,11 @@ I care about writing clean, maintainable code and understanding the
 
 ## Projects
 
+## Projects
+
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [Task Manager API v2](https://github.com/AhmedIhab454/TaskManager.Api) | Secure REST API with JWT auth, user-scoped tasks, full CRUD, and global error handling | ASP.NET Core, EF Core, SQL Server |
+| [Job Application Tracker API](https://github.com/AhmedIhab454/JobTracker.Api) | Layered REST API with JWT auth, FluentValidation, and status tracking | ASP.NET Core, EF Core, SQL Server |
+| [Task Manager API v2](https://github.com/AhmedIhab454/TaskManager.Api) | Secure REST API with JWT auth, user-scoped tasks, and global error handling | ASP.NET Core, EF Core, SQL Server |
 | [Expense Tracker API](https://github.com/AhmedIhab454/ExpenseTracker.Api) | REST API for tracking personal expenses | ASP.NET Core, EF Core |
-| [Task Manager API v1](https://github.com/AhmedIhab454/TaskManger.Basic) | Basic CRUD API — the starting point | ASP.NET Core, In-Memory DB |
+| [Task Manager API v1](https://github.com/AhmedIhab454/TaskManger.Basic) | Basic CRUD API — the starting point | ASP.NET Core, In-Memory DB ||
